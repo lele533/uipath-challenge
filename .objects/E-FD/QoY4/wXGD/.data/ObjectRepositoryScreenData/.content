@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="2oCpjtFbJEqHZNgBbETI3w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="0, 0, 0, 0" BrowserType="Chrome" Selector="&lt;html title='Rpa Challenge' app='chrome.exe' /&gt;" Url="https://rpachallenge.com/" Version="V3">
+      <imageRef attrName="InformativeScreenshot" originalValue="c2a7fcae4cb14ce456cfdf1f4f71e167.jpg" xmlns="">0GGFZrEv_4UWJBXs6IdiX-w</imageRef>
+    </TargetApp>
+    <NInteractionMode x:Key="InteractionMode">DebuggerApi</NInteractionMode>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>
